@@ -19,7 +19,7 @@ Yazı yazarken çalışmaz, yanlışlıkla değersen bir şey olmaz.
 
 1. İndirdiğin `Kenar.zip` dosyasına çift tıkla.
 2. Çıkan **Kenar**'ı Uygulamalar klasörüne sürükle ve aç.
-3. Pencere açılmaz. Ekranın üstündeki çubukta Kenar'ın simgesi belirir, uygulama çalışıyor demektir.
+3. Pencere açılmaz. Ekranın üstündeki çubukta küçük bir ayar çubuğu simgesi belirir, uygulama çalışıyor demektir.
 4. Mac her açıldığında başlasın istersen simgeye tıkla, **Mac açılınca başlat**'ı seç.
 
 Kenarlar tepki vermiyorsa simgeye tıkla, **Giriş İzleme iznini aç…** yazıyorsa ona bas ve Kenar'a izin ver.
